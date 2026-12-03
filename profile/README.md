@@ -2,7 +2,7 @@
 
 Hands-on AI architecture labs, system design tracks, and operator training built with coding agents.
 
-**Website:** [frankx.ai/academy](https://frankx.ai/academy) Â· **Ecosystem:** [Starlight Intelligence](https://github.com/Starlight-Intelligence) Â· [Starlight Systems](https://github.com/Starlight-Intelligence-Systems) Â· [Arcanea Labs](https://github.com/Arcanea-Labs) Â· [GenCreator](https://github.com/GenCreator-ai) Â· [FrankX](https://github.com/FrankX-AI)
+**Website:** [frankx.ai/academy](https://frankx.ai/academy) / **Ecosystem:** [Starlight Intelligence](https://github.com/Starlight-Intelligence) / [Starlight Systems](https://github.com/Starlight-Intelligence-Systems) / [Arcanea Labs](https://github.com/Arcanea-Labs) / [GenCreator](https://github.com/GenCreator-ai) / [FrankX](https://github.com/FrankX-AI)
 
 ---
 
@@ -22,6 +22,7 @@ flowchart LR
 
 | Repository | Purpose | Link |
 | :--- | :--- | :--- |
+| [**track-01-memory-that-holds**](https://github.com/AI-Architect-Academy/track-01-memory-that-holds) | **Start here.** Build a retrieval memory that cites its sources and refuses when it has no evidence. 8 modules, no API key, no vector database. Ends in a runnable artifact plus a check command you run yourself. | [Run the check](https://github.com/AI-Architect-Academy/track-01-memory-that-holds#start) |
 | [**ai-architect-academy**](https://github.com/AI-Architect-Academy/ai-architect-academy) | Learn AI architecture by building real systems with coding agents: labs, rubrics, and reference blueprints. | [Website](https://frankx.ai/academy) |
 
 ## Quickstart
@@ -43,7 +44,7 @@ Every repository in **AI Architect Academy** follows the Starlight estate engine
 
 ---
 
-<sub>Maintained by <a href="https://github.com/frankxai">Frank Riemer (frankxai)</a> Â· Built on the <a href="https://github.com/Starlight-Intelligence-Systems/Starlight-Intelligence-System">Starlight Intelligence Protocol (SIP)</a></sub>
+<sub>Maintained by <a href="https://github.com/frankxai">Frank Riemer (frankxai)</a> / Built on the <a href="https://github.com/Starlight-Intelligence-Systems/Starlight-Intelligence-System">Starlight Intelligence Protocol (SIP)</a></sub>
 
 ---
 
